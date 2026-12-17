@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="168" viewBox="0 0 1200 168" role="img" aria-label="Computer Hardware, Operating Systems, Computer Networks, Cybersecurity">
+<rect x="6" y="6" width="288" height="156" rx="16" fill="#0d1117" stroke="#30363d"/>
+<text x="34" y="52" font-family="ui-monospace, Menlo, monospace" font-size="14" letter-spacing="3" fill="#6e7681">01</text>
+<circle cx="258" cy="44" r="4" fill="#f0f6fc"/>
+<text x="34" y="108" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="27" font-weight="600" fill="#f0f6fc">Computer</text>
+<text x="34" y="140" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="27" font-weight="600" fill="#8b949e">Hardware</text>
+<rect x="306" y="6" width="288" height="156" rx="16" fill="#0d1117" stroke="#30363d"/>
+<text x="334" y="52" font-family="ui-monospace, Menlo, monospace" font-size="14" letter-spacing="3" fill="#6e7681">02</text>
+<circle cx="558" cy="44" r="4" fill="#f0f6fc"/>
+<text x="334" y="108" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="27" font-weight="600" fill="#f0f6fc">Operating</text>
+<text x="334" y="140" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="27" font-weight="600" fill="#8b949e">Systems</text>
+<rect x="606" y="6" width="288" height="156" rx="16" fill="#0d1117" stroke="#30363d"/>
+<text x="634" y="52" font-family="ui-monospace, Menlo, monospace" font-size="14" letter-spacing="3" fill="#6e7681">03</text>
+<circle cx="858" cy="44" r="4" fill="#f0f6fc"/>
+<text x="634" y="108" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="27" font-weight="600" fill="#f0f6fc">Computer</text>
+<text x="634" y="140" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="27" font-weight="600" fill="#8b949e">Networks</text>
+<rect x="906" y="6" width="288" height="156" rx="16" fill="#0d1117" stroke="#30363d"/>
+<text x="934" y="52" font-family="ui-monospace, Menlo, monospace" font-size="14" letter-spacing="3" fill="#6e7681">04</text>
+<circle cx="1158" cy="44" r="4" fill="#f0f6fc"/>
+<text x="934" y="108" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="27" font-weight="600" fill="#f0f6fc">Cyber</text>
+<text x="934" y="140" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="27" font-weight="600" fill="#8b949e">security</text>
+</svg>
