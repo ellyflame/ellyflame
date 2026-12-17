@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-label="animated network">
+  <rect width="1200" height="170" rx="18" fill="#0d1117"/>
+  <g stroke="#38bdf8" stroke-opacity="0.3" stroke-width="1.5" fill="none" stroke-dasharray="4 6">
+    <path d="M70 120 L240 45 L410 115 L600 40 L790 115 L960 45 L1130 120">
+      <animate attributeName="stroke-dashoffset" values="100;0" dur="4s" repeatCount="indefinite"/>
+    </path>
+    <path d="M70 120 L410 115 L790 115 L1130 120" stroke="#a78bfa" stroke-opacity="0.25">
+      <animate attributeName="stroke-dashoffset" values="0;100" dur="6s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <g>
+    <circle cx="70" cy="120" r="6" fill="#e5e7eb"><animate attributeName="r" values="5;8;5" dur="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="240" cy="45" r="6" fill="#38bdf8"><animate attributeName="r" values="5;9;5" dur="2.6s" begin="0.3s" repeatCount="indefinite"/></circle>
+    <circle cx="410" cy="115" r="6" fill="#e5e7eb"><animate attributeName="r" values="5;8;5" dur="2.4s" begin="0.7s" repeatCount="indefinite"/></circle>
+    <circle cx="600" cy="40" r="7" fill="#a78bfa"><animate attributeName="r" values="6;10;6" dur="2.8s" begin="0.1s" repeatCount="indefinite"/></circle>
+    <circle cx="790" cy="115" r="6" fill="#e5e7eb"><animate attributeName="r" values="5;8;5" dur="2.4s" begin="1s" repeatCount="indefinite"/></circle>
+    <circle cx="960" cy="45" r="6" fill="#38bdf8"><animate attributeName="r" values="5;9;5" dur="2.6s" begin="0.5s" repeatCount="indefinite"/></circle>
+    <circle cx="1130" cy="120" r="6" fill="#e5e7eb"><animate attributeName="r" values="5;8;5" dur="2.2s" begin="1.3s" repeatCount="indefinite"/></circle>
+  </g>
+  <circle r="4" fill="#ffffff">
+    <animateMotion dur="6s" repeatCount="indefinite" path="M70 120 L240 45 L410 115 L600 40 L790 115 L960 45 L1130 120"/>
+  </circle>
+  <circle r="3" fill="#a78bfa">
+    <animateMotion dur="8s" begin="1.5s" repeatCount="indefinite" path="M1130 120 L960 45 L790 115 L600 40 L410 115 L240 45 L70 120"/>
+  </circle>
+</svg>
