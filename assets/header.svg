@@ -11,8 +11,7 @@
     <path d="M100 0V300M200 0V300M300 0V300M400 0V300M500 0V300M600 0V300M700 0V300M800 0V300M900 0V300M1000 0V300M1100 0V300"/>
     <path d="M0 75H1200M0 150H1200M0 225H1200"/>
   </g>
-  <text x="600" y="92" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="6" fill="#8b949e">COMPUTER SCIENCE · TECHNOLOGY</text>
-  <text x="600" y="185" text-anchor="middle" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="96" font-weight="650" letter-spacing="-2" fill="#f0f6fc">elly</text>
-  <rect x="552" y="214" width="96" height="3" rx="1.5" fill="#f0f6fc"/>
-  <text x="600" y="252" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="3" fill="#8b949e">HARDWARE — SYSTEMS — NETWORKS — SECURITY</text>
+  <text x="600" y="104" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="6" fill="#8b949e">COMPUTER SCIENCE · TECHNOLOGY</text>
+  <text x="600" y="198" text-anchor="middle" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="96" font-weight="650" letter-spacing="-2" fill="#f0f6fc">elly</text>
+  <rect x="552" y="228" width="96" height="3" rx="1.5" fill="#f0f6fc"/>
 </svg>
